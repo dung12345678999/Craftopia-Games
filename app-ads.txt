@@ -3354,7 +3354,7 @@ zmaticoo.com,5135063,RESELLER
 zmaticoo.com,5135224,RESELLER
 zmaticoo.com,5135302,RESELLER
 zoomd.com,88478941,RESELLER
-bigo.sg,hyh2r4zq8k,DIRECT
+bigo.sg,mt0aei1j1j,DIRECT
 onetag.com, 970b4089dd78c5f, RESELLER
 monetrix.ai, 10688, RESELLER
 pubmatic.com, 164524, RESELLER, 5d62403b186f2ace
@@ -3429,6 +3429,5 @@ global.e.mi.com, 441, RESELLER
 pubmatic.com, 168506, RESELLER, 5d62403b186f2ace
 pubx.ai, 135799867273079, RESELLER
 e-planning.net,6180126a4324a5d2,RESELLER,c1ba615865ed87b2
-
 
 
