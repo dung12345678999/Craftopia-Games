@@ -3729,3 +3729,4 @@ global.e.mi.com, 441, RESELLER
 pubmatic.com, 168506, RESELLER, 5d62403b186f2ace
 pubx.ai, 135799867273079, RESELLER
 e-planning.net,6180126a4324a5d2,RESELLER,c1ba615865ed87b2
+bigo.sg,mt0aei1j1j,DIRECT
